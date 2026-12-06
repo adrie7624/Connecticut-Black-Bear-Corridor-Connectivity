@@ -1,2 +1,81 @@
-# Connecticut-Black-Bear-Corridor-Connectivity
-ArcPy automation workflow for modeling and prioritizing black bear movement corridors in Connecticut using habitat suitability, resistance surfaces, and corridor connectivity analysis.
+## Black Bear Corridor Connectivity Automation
+
+# Overview
+This project automates a wildlife corridor connectivity workflow for American Black Bears in Connecticut using ArcPy and ArcGIS Pro. The script converts a habitat suitability raster into a resistance surface, identifies habitat patches, models landscape connectivity, and prioritizes corridors based on movement cost.
+
+The workflow was developed as a portfolio project to demonstrate ArcPy automation, wildlife habitat analysis, resistance modeling, and corridor connectivity analysis using reproducible geospatial methods.
+
+# Objectives
+  - Identify core black bear habitat from a habitat suitability model
+  - Delineate habitat patches across the landscape
+  - Create habitat and road resistance surfaces
+  - Generate a final resistance surface using weighted resistance factors
+  - Model wildlife movement corridors using Optimal Corridor Connections
+  - Rank corridors according to movement cost for conservation prioritization
+
+# Workflow
+1. Core Habitat Identification
+   - Input habitat suitability raster
+   - Reclassify suitability values to identify core habitat
+   - Convert core habitat raster to polygons
+2. Habitat Patch Analysis
+   - Calculate patch area
+   - Remove habitat patches below a minimum acreage threshold
+3. Resistance Surface Development
+   - Convert habitat suitability into habitat resistance
+   - Reclassify road distance into road resistance
+   - Combine resistance layers using weighted raster calculations
+4. Corridor Connectivity Modeling
+   - Use Optimal Corridor Connections to identify potential movement corridors
+   - Generate corridor polygons and corridor connection features
+5. Corridor Prioritization
+   - Classify corridors using PATHCOST values
+   - Assign High, Medium, and Low conservation priority rankings
+
+# Inputs
+  - Habitat Suitability Raster
+  - Road Distance Raster
+
+# User Parameters
+1. suitability_threshold = 6
+2. minimum_patch_size = 250   #acres
+3. habitat_weight = 80
+4. road_weight = 20
+
+# Outputs
+  - Core habitat raster
+  - Habitat patch polygons
+  - Habitat resistance raster
+  - Road resistance raster
+  - Final resistance surface
+  - Optimal corridor polygons
+  - Corridor connection lines
+  - Neighbor corridor polygons
+  - Neighbor connection lines
+  - Corridor priority classifications
+
+# Resulting Map
+
+
+# Software
+  - ArcGIS Pro
+  - ArcPy
+  - Spatial Analyst Extension
+  - Python
+
+# Applications
+This workflow can be adapted for:
+  - Wildlife corridor planning
+  - Habitat connectivity studies
+  - Conservation prioritization
+  - Landscape ecology analyses
+  - Resistance-based movement modeling
+
+# Data Sources
+
+
+# Author
+Adrie Hippard
+
+M.S. Geography & Environmental Sustainability (Geospatial Technologies)
+University of Oklahoma
