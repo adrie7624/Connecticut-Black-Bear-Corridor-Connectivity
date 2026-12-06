@@ -72,17 +72,7 @@ This workflow can be adapted for:
   - Resistance-based movement modeling
 
 # Data Sources
-Connecticut State Boundaries: Study Area Extent (Census.gov)
 
-Primary Roads: Road Distance Analysis (Census.gov - 2026 TIGER/Line Shapefiles:Roads)
-
-Surface Water Layers: Water Distance Analysis (USGS Hydrography)
-
-Land Cover Raster: Habitat Suitability Classification (MRLC - Multi Resolution Land Characteristics Consortium)
-
-Connecticut Black Bear GPS Points:
-
-Oliver RY, Yanco SW, Ellis-Soto D, Jesmer BR, Cohen J, Gao S, Patchett R, Avgar T, Bildstein K, Bakner NW, et al. 2026. Interacting effects of human presence and landscape modification on birds and mammals. Science. https://doi.org/10.1126/science.adq3396<img width="3300" height="2550" alt="Black Bear Corridor Connectivity Map" src="https://github.com/user-attachments/assets/171fcbaa-7a0a-4c10-8ac5-66d151dd00b9" />
 
 
 # Author
